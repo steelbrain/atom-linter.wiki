@@ -29,12 +29,16 @@ This is a guide to migrating old code to the newer APIs
 * `FindCache` exported, allowing `FindCache.clear()` to be called if necessary (v4.1.1)
 * A 10 second execution timeout was added in v4.6.0
 
-# APV v4 -> API v5
+# API v4 -> API v5
 
 * `findCached()` and `findCachedAsync()` guaranteed available (added in v4.1.0)
 * `tempFiles()` guaranteed available (added in v4.3.0)
 * Handling of return codes implemented, potentially breaking providers of linters that don't follow common best practices.
   * If the linter normally outputs on `stderr`, setting the `allowEmptyStderr` option to true will allow it to have no output on a run (eg. one with no issues to report)
+
+# API v5 -> API v6
+
+* `rangeFromLineNumber` updated to return a range that wraps a word not an entire line. (API breaking change)
 
 ----
 
