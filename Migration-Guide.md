@@ -34,7 +34,7 @@ This is a guide to migrating old code to the newer APIs
 * `findCached()` and `findCachedAsync()` guaranteed available (added in v4.1.0)
 * `tempFiles()` guaranteed available (added in v4.3.0)
 * Handling of return codes implemented, potentially breaking providers of linters that don't follow common best practices.
-  * If the linter normally outputs on `stderr`, setting the `allowEmptyStderr` option to true will allow it to have no output on a run (eg. one with no issues to report)
+* If the linter normally outputs on `stderr`, setting the `allowEmptyStderr` option to true will allow it to have no output on a run (eg. one with no issues to report)
 
 # API v5 -> API v6
 
